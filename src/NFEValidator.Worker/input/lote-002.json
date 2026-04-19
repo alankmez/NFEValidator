@@ -1,0 +1,104 @@
+{
+  "loteId": "LOTE-002",
+  "documentos": [
+    {
+      "id": "DOC-001",
+      "tipo": "NFE",
+      "numero": "12345",
+      "serie": "1",
+      "valor": 1500.50,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-10"
+    },
+    {
+      "id": "DOC-002",
+      "tipo": "NFSE",
+      "numero": "54321",
+      "serie": "2",
+      "valor": 200.00,
+      "cnpjEmitente": "98765432000110",
+      "dataEmissao": "2026-04-11"
+    },
+    {
+      "id": "DOC-003",
+      "tipo": "INVALIDO",
+      "numero": "99999",
+      "serie": "3",
+      "valor": 100.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-12"
+    },
+    {
+      "id": "DOC-004",
+      "tipo": "NFE",
+      "numero": "",
+      "serie": "4",
+      "valor": 500.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-13"
+    },
+    {
+      "id": "DOC-005",
+      "tipo": "NFE",
+      "numero": "11111",
+      "serie": "",
+      "valor": 300.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-14"
+    },
+    {
+      "id": "DOC-006",
+      "tipo": "NFE",
+      "numero": "22222",
+      "serie": "5",
+      "valor": -10.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-15"
+    },
+    {
+      "id": "DOC-007",
+      "tipo": "NFE",
+      "numero": "33333",
+      "serie": "6",
+      "valor": 100.00,
+      "cnpjEmitente": "111",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-16"
+    },
+    {
+      "id": "DOC-008",
+      "tipo": "NFE",
+      "numero": "44444",
+      "serie": "7",
+      "valor": 100.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "222",
+      "dataEmissao": "2026-04-17"
+    },
+    {
+      "id": "DOC-009",
+      "tipo": "NFE",
+      "numero": "55555",
+      "serie": "8",
+      "valor": 100.00,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "INVALID_DATE"
+    },
+    {
+      "id": "DOC-010",
+      "tipo": "NFE",
+      "numero": "12345",
+      "serie": "1",
+      "valor": 1500.50,
+      "cnpjEmitente": "12345678000195",
+      "cnpjDestinatario": "98765432000110",
+      "dataEmissao": "2026-04-18"
+    }
+  ]
+}

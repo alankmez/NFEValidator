@@ -1,0 +1,76 @@
+{
+  "loteId": "LOTE-002",
+  "totalDocumentos": 10,
+  "validos": 1,
+  "invalidos": 9,
+  "documentos": [
+    {
+      "id": "DOC-001",
+      "status": "VALIDO",
+      "erros": []
+    },
+    {
+      "id": "DOC-002",
+      "status": "INVALIDO",
+      "erros": [
+        "tipo invalido"
+      ]
+    },
+    {
+      "id": "DOC-003",
+      "status": "INVALIDO",
+      "erros": [
+        "tipo invalido"
+      ]
+    },
+    {
+      "id": "DOC-004",
+      "status": "INVALIDO",
+      "erros": [
+        "numero nao informado"
+      ]
+    },
+    {
+      "id": "DOC-005",
+      "status": "INVALIDO",
+      "erros": [
+        "serie nao informada"
+      ]
+    },
+    {
+      "id": "DOC-006",
+      "status": "INVALIDO",
+      "erros": [
+        "valor deve ser maior que zero"
+      ]
+    },
+    {
+      "id": "DOC-007",
+      "status": "INVALIDO",
+      "erros": [
+        "cnpjEmitente invalido"
+      ]
+    },
+    {
+      "id": "DOC-008",
+      "status": "INVALIDO",
+      "erros": [
+        "cnpjDestinatario invalido"
+      ]
+    },
+    {
+      "id": "DOC-009",
+      "status": "INVALIDO",
+      "erros": [
+        "dataEmissao invalida"
+      ]
+    },
+    {
+      "id": "DOC-010",
+      "status": "INVALIDO",
+      "erros": [
+        "documento duplicado"
+      ]
+    }
+  ]
+}

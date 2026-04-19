@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/NFEValidator.Application/NFEValidator.Application.csproj" Id="831b8639-55a7-4b49-a860-81e031ccd067" />
+    <Project Path="src/NFEValidator.Worker/NFEValidator.Worker.csproj" />
+    <Project Path="src/NFEValidator.Domain/NFEValidator.Domain.csproj" Id="cb4cbfec-513c-4769-bdcc-c468092ea700" />
+    <Project Path="src/NFEValidator.Infrastructure/NFEValidator.Infrastructure.csproj" Id="80d2ad10-afa0-4674-8138-60ab2246a65f" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NFEValidator.ArchitectureTests/NFEValidator.ArchitectureTests.csproj" Id="fda3974f-59c9-408f-a927-fa127e5e76b2" />
+    <Project Path="tests/NFEValidator.IntegrationTests/NFEValidator.IntegrationTests.csproj" Id="7795614a-74f0-415f-a36b-59459bc65f47" />
+    <Project Path="tests/NFEValidator.UnitTests/NFEValidator.UnitTests.csproj" Id="322ca372-f6cf-44eb-b3b3-d0212e8247e9" />
+  </Folder>
+</Solution>
